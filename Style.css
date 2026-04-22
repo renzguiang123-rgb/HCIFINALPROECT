@@ -1,0 +1,50 @@
+body {
+    background-color: mistyrose;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+h1, h2 {
+    font-family: 'Comic Sans Ms', sans-serif;
+}
+.nav-bar {
+    background-color: hotpink;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    padding: 10px 0;
+}
+.nav-bar a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 0;
+    width: 25%;
+    text-align: center;
+    display: inline-block;
+    border: 2px solid lightpink;
+    border-radius: 5px;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+section {
+    background-color: pink;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    border: 2px solid lightpink;
+}
+p {
+    font-size: 18px;
+    text-shadow: 0.5px 0.5px lightpink;
+}
+.product {
+    display: inline-block;
+    width: 250px;
+    margin: 20px;
+    padding: 10px;
+    background-color: lightpink;
+    border-radius: 10px;
+    border: 1px solid lightpink;
+}
